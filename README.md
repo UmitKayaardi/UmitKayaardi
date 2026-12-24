@@ -27,6 +27,7 @@ Snap a restaurant receipt and a vision model reads the items; assign them to fri
 ## Tech I work with
 
 **AI & ML:** Python · LLMs · RAG · Agentic AI · Prompt engineering · Whisper · Vision-language models · TensorFlow · Keras · Scikit-learn · OpenCV · YOLO
+
 **Engineering:** FastAPI · React · TypeScript · Docker · REST APIs · GitHub Actions (CI/CD) · Automated testing · Vercel · Hugging Face Spaces
 
 ---
